@@ -1,3 +1,3 @@
 # Parte segunda
 
-Autoridades de la Confederación
+Autoridades de la Nación
