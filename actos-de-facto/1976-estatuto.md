@@ -30,7 +30,7 @@ Las facultades legislativas que la Constitución Nacional otorga al Congreso, in
 
 ## Artículo 6
 
-En caso de ausencia del país, licencia autorizada por la Junta Militar, o enfermedad del Presidente de la Nación, el Poder Ejecutivo será asumido por el Ministro de Planeamiento con las mismas formalidades establecidas para el Presidente. En caso de acefalía, será reemplazado por el precitado Ministro, hasta la designación de un nuevo Presidente por la Junta Militar.
+En caso de ausencia del país, licencia autorizada por la Junta Militar, o enfermedad del Presidente de la Nación, el Poder Ejecutivo será asumido por el Ministro del Interior con las mismas formalidades establecidas para el Presidente. En caso de acefalía, será reemplazado por el precitado Ministro, hasta la designación de un nuevo Presidente por la Junta Militar.
 
 ## Artículo 7
 
