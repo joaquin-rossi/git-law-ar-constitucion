@@ -14,7 +14,7 @@ La Junta Militar podrá, cuando por razones de Estado lo considere conveniente, 
 
 También inicialmente removerá y designará a los miembros de la Corte Suprema de Justicia de la Nación, al Procurador General de la Nación y al Fiscal General de la Fiscalía Nacional de Investigaciones Administrativas.
 
-Ejercerá, asimismo, las facultades que los incisos 15, 17, 18 y 19 del Artículo 86 de la Constitución Nacional otorgan al PEN, como así también las que los incisos 21, 22, 23, 24, 25 y 26 del Artículo 67 atribuyen al Congreso.
+Ejercerá asimismo las facultades que los incisos 14 (en lo que respecta a la conclusión de tratados de paz, de alianzas, de límites y de neutralidad), 15, 17, 18 y 19 del Artículo 86 de la Constitución Nacional otorgan al PEN, como así también las que los incisos 19 (en lo que se refiere a tratados de paz, alianzas, de límites y de neutralidad), 21, 22, 23, 24, 25 y 26 del Artículo 67 atribuyen al Congreso.
 
 ## Artículo 3
 
@@ -22,11 +22,11 @@ La Junta Militar sólo sesionará con la presencia de la totalidad de sus miembr
 
 ## Artículo 4
 
-El Presidente de la Nación tendrá las atribuciones establecidas en el Artículo 86 de la Constitución Nacional con excepción de lo especificado en sus incisos 1° (primera parte), 5° (en lo que respecta a los miembros de la Corte Suprema, cuya designación se realizará de acuerdo con lo establecido en el Artículo 9° del presente Estatuto), 15, 17, 18 y 19. En lo que respecta al inciso 16 del citado artículo, los empleos de Oficiales Superiores de las Fuerzas Armadas serán provistos por el Presidente de la Nación, a cuyo efecto convalidará las respectivas resoluciones de los Comandos Generales de las Fuerzas Armadas.
+El Presidente de la Nación tendrá las atribuciones establecidas en el Artículo 86 de la Constitución Nacional con excepción de los especificado en sus incisos 1° (primera parte), 5° (en lo que respecta a los miembros de la Corte Suprema, cuya designación se realizará de acuerdo con lo establecido en el Artículo 9° del presente Estatuto), 14 (en lo que respecta a la conclusión de tratados de paz, de alianzas, de límites y de neutralidad, de acuerdo con lo establecido en el Artículo 2° del presente Estatuto), 15, 17, 18 y 19. En lo que respecta al inciso 16 del citado Artículo, los empleos de Oficiales Superiores de las Fuerzas Armadas serán provistos por el Presidente de la Nación, a cuyo efecto convalidará las respectivas resoluciones de los Comandos en Jefe de las Fuerzas Armadas. Para la designación de Embajadores y Ministros Plenipotenciarios deberá requerir el acuerdo de la Junta Militar.
 
 ## Artículo 5
 
-Las facultades legislativas que la Constitución Nacional otorga al Congreso, incluidas las que son privativas de cada una de las Cámaras, serán ejercidas por el Presidente de la Nación, con excepción de aquellas previstas en los Arts. 45, 51 y 52 y en los incisos 21, 22, 23, 24, 25 y 26 del Art. 67. Una Comisión de Asesoramiento Legislativo intervendrá en la formación y sanción de las leyes, conforme al procedimiento que se establezca.
+Las facultades legislativas que la Constitución Nacional otorga al Congreso, incluídas las que son privativas de cada una de las Cámaras, serán ejercidas por el Presidente de la Nación, con excepción de aquéllas previstas en los Artículos 45, 51 y 52 y en los incisos 19 (en lo que se refiere a tratados de paz, alianzas, de límites y de neutralidad), 21, 22, 23, 24, 25 y 26 del Artículo 67. Una Comisión de Asesoramiento Legislativo intervendrá en la formulación y sanción de las leyes, conforme al procedimiento que se establezca.
 
 ## Artículo 6
 
@@ -42,9 +42,9 @@ La Comisión de Asesoramiento Legislativo estará integrada por nueve Oficiales 
 
 ## Artículo 9
 
-Para cubrir vacantes de Jueces de la Corte Suprema de Justicia, Procurador General de la Nación y Fiscal General de la Fiscalía Nacional de Investigaciones Administrativas, el Presidente de la Nación convalidará las designaciones efectuadas por la Junta Militar.
+Para cubrir vacantes de jueces de la Corte Suprema de Justicia, Procurador General de la Nación, Fiscal General de la Fiscalía Nacional de Investigaciones Administrativas y Miembros del Tribunal de Cuentas de la Nación, el Presidente de la Nación convalidará las designaciones efectuadas por la Junta Militar.
 
-Los nombramientos de Jueces de los Tribunales Inferiores de la Nación, serán efectuados por el Presidente de la Nación.
+Los nombramientos de jueces de los Tribunales inferiores de la Nación serán efectuados por el Presidente de la Nación.
 
 ## Artículo 10
 
@@ -56,7 +56,11 @@ A los efectos previstos en los Arts. 45, 51 y 52 de la Constitución Nacional, e
 
 ## Artículo 12
 
-El PEN proveerá lo concerniente a los gobiernos provinciales y designará los Gobernadores, quienes ejercerán sus facultades conforme a las instrucciones que imparta la Junta Militar.
+El PEN proveerá lo concerniente a los Gobiernos Provinciales y designará los Gobernadores, previo acuerdo de la Junta Militar, quienes estarán investidos de las facultades e inmunidades que prevean las Constituciones de las respectivas Provincias para los Poderes Ejecutivos y Legislativos y mantendrán sus relaciones con el Gobierno Nacional por conducto del Ministerio del Interior.
+
+El mandato de los titulares de los gobiernos de Provincias tendrá igual duración que la del PEN que lo designó, pudiendo ser reelegidos por una única vez. El tiempo total de duración de su mandato en ningún caso debe exceder los seis años consecutivos.
+
+Su remoción será facultad del PEN, previo informe a la Junta Militar.
 
 ## Artículo 13
 
@@ -67,3 +71,9 @@ Asimismo, cada Provincia dictará una ley de enjuiciamiento de magistrados judic
 ## Artículo 14
 
 Los Gobiernos Nacional y Provinciales ajustarán su acción a los objetivos básicos que fijó la Junta Militar, al presente Estatuto y a las Constituciones Nacional y Provinciales en tanto no se opongan a aquéllos.
+
+## Artículo 15
+
+El presente Estatuto y los demás Documentos Básicos del Proceso de Reorganización Nacional solamente podrán ser modificados por decisión unánime de la Junta Militar.
+
+El mismo requisito se aplicará para el agregado de cualquier documento que se incorpore como Documento Básico.
