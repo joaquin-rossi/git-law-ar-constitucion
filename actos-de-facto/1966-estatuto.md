@@ -6,7 +6,7 @@ Que el gobierno ejerce la representación de todo el pueblo de la República, cu
 
 ## Artículo 1
 
-El Poder ejecutivo de la Nación será desempeñado por el ciudadano que con el título de presidente de la Nación Argentina, designe esta Junta Revolucionaria.
+El Gobierno será ejercido por la Junta de Comandantes en Jefe, cuyo Presidente, con el título de Presidente de la Nación Argentina, desempeñará las funciones propias del Poder Ejecutivo y las de naturaleza legislativa mencionadas en el artículo 5° de este Estatuto, con las facultades y en las condiciones que él establece.
 
 ## Artículo 2
 
@@ -22,7 +22,7 @@ El gobierno respetará todas las obligaciones internacionales contraídas por la
 
 ## Artículo 5
 
-El presidente de la Nación ejercerá todas las facultades legislativas que la Constitución nacional otorga al Congreso, incluídas las que son privativas de cada una de las Cámaras, con excepción de aquellas previstas en los arts. 45, 51 y 52 para los casos de juicio político a los jueces de los tribunales nacionales.
+El Presidente de la Nación Argentina ejercerá, en representación de la Junta de Comandantes en Jefe, las funciones ejecutivas y legislativas que la Constitución Nacional otorga al Poder Ejecutivo de la Nación y al Congreso, respectivamente, incluidas las que son privativas de cada una de las Cámaras, con excepción de las previstas en los artículos 45, 51 y 52, la sanción de las leyes y decretos calificados como de significativa trascendencia por cualquiera de los miembros de la Junta de Comandantes en Jefe requerirá el acuerdo expreso de ésta, que resolverá por simple mayoría.
 
 ## Artículo 6
 
@@ -44,6 +44,6 @@ En lo referente al Poder Judicial, los gobernadores podrán proponer la remoció
 
 ## Artículo 10
 
-En caso de ausencia del país del presidente de la Nación Argentina, el Poder Ejecutivo será ejercido por el ministro del Interior.
+La Junta de Comandantes en Jefe reglamentará, por ley especial, el sistema de reemplazo de sus miembros, sea para casos temporarios como definitivos. Hasta tanto se dicte dicha ley, en caso de ausencia temporaria de cualquiera de los miembros de la Junta de Comandantes en Jefe, el Oficial Superior que lo reemplace transitoriamente como Comandante en Jefe de su Fuerza asumirá de inmediato las atribuciones acordadas por este Estatuto a los miembros de la Junta de Comandantes en Jefe.
 
-Para el caso de incapacidad o muerte del presidente, su sucesor será designado de común acuerdo por los comandantes en jefe de las fuerzas armadas.
+Cuando el Presidente de la Nación se ausente del país sus funciones serán desempeñadas por el miembro de la Junta de Comandantes en Jefe a cuya Fuerza corresponda ejercer la Presidencia de dicho organismo en el período siguiente.
