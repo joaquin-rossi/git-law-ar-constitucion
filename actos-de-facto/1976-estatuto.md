@@ -26,7 +26,7 @@ El Presidente de la Nación tendrá las atribuciones establecidas en el Artícul
 
 ## Artículo 5
 
-Las facultades legislativas que la Constitución Nacional otorga al Congreso, incluídas las que son privativas de cada una de las Cámaras, serán ejercidas por el Presidente de la Nación, con excepción de aquéllas previstas en los Artículos 45, 51 y 52 y en los incisos 19 (en lo que se refiere a tratados de paz, alianzas, de límites y de neutralidad), 21, 22, 23, 24, 25 y 26 del Artículo 67. Una Comisión de Asesoramiento Legislativo intervendrá en la formulación y sanción de las leyes, conforme al procedimiento que se establezca.
+Las facultades legislativas que la Constitución Nacional otorga al Congreso, incluídas las que son privativas de cada una de las Cámaras, serán ejercidas por el Presidente de la Nación, con excepción de aquéllas previstas en los Artículos 45, 51 y 52 y en los incisos 19 (en lo que se refiere a tratados de paz, alianzas, de límites y de neutralidad), 21, 22, 23, 24, 25 y 26 del Artículo 67.
 
 ## Artículo 6
 
@@ -35,10 +35,6 @@ En caso de ausencia del país, licencia autorizada por la Junta Militar, o enfer
 ## Artículo 7
 
 Una ley establecerá el número de Ministros y Secretarios de Estado que tendrán a su cargo el despacho de los negocios de la Nación, como asimismo sus funciones y vinculación de dependencia.
-
-## Artículo 8
-
-La Comisión de Asesoramiento Legislativo estará integrada por nueve Oficiales Superiores, designados tres por cada una de las Fuerzas Armadas.
 
 ## Artículo 9
 
