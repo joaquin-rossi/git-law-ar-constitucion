@@ -1,3 +1,3 @@
-# Capítulo V
+# Capítulo quinto
 
-De la formacion y sancion de las leyes
+De la formación y sanción de las leyes

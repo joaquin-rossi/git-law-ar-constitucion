@@ -1,3 +1,3 @@
-# Sección 3ª
+# Sección tercera
 
 Del Poder Judicial

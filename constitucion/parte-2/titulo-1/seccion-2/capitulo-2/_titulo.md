@@ -1,3 +1,3 @@
-# Capítulo II
+# Capítulo segundo
 
-De la forma y tiempo de la elección del Presidente y Vice-Presidente de la Nación
+De la forma y tiempo de la elección del Presidente y vicepresidente de la Nación

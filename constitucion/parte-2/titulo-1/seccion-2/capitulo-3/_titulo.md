@@ -1,3 +1,3 @@
-# Capítulo III
+# Capítulo tercero
 
 Atribuciones del Poder Ejecutivo

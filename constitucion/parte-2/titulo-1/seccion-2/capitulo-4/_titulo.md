@@ -1,3 +1,3 @@
-# Capítulo IV
+# Capítulo cuarto
 
-De los Ministros del Poder Ejecutivo
+Del jefe de gabinete y demás ministros del Poder Ejecutivo

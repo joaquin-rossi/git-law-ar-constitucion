@@ -1,3 +1,3 @@
-# Capítulo IV
+# Capítulo cuarto
 
 Atribuciones del Congreso

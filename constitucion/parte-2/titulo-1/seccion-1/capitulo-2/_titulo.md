@@ -1,3 +1,3 @@
-# Capítulo II
+# Capítulo segundo
 
 Del Senado
