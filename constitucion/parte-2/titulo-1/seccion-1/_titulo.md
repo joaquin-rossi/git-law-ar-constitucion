@@ -1,3 +1,3 @@
-# Sección primera
+# Sección 1ª
 
-Del Poder Legislativo
+Del Poder Lejislativo

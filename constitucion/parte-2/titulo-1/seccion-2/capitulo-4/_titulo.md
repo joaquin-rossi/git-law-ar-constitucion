@@ -1,3 +1,3 @@
 # Capítulo IV
 
-De los ministros del Poder Ejecutivo
+De los Ministros del Poder Ejecutivo

@@ -1,3 +1,3 @@
-# Segunda parte
+# Parte segunda
 
 Autoridades de la Nación

@@ -1,3 +1,1 @@
-# Primera parte
-
-Principios fundamentales
+# Parte primera
