@@ -1,3 +1,3 @@
-# Capítulo único
+# Capítulo I
 
-Declaraciones, derechos y garantías
+Forma de gobierno y declaraciones políticas

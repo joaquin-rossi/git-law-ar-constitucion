@@ -1,3 +1,3 @@
-# Sección 2ª
+# Sección segunda
 
 Del Poder Ejecutivo
